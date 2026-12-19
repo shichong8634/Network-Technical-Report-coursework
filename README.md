@@ -1,6 +1,11 @@
 # A Comparative Study of Shannon and Nyquist Channel Capacity Models
 
 A course project for the **Networks and Data Communications** module at Griffith College Dublin.
+**Programme:** BSc Computing Science  
+**Stage:** 3  
+**Module:** Networks and Data Communications  
+**Institution:** Griffith College Dublin  
+**Assignment Grade:** 82/100
 
 ## Overview
 
