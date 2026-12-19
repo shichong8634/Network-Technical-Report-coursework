@@ -71,6 +71,8 @@ School-Course-Project/
 ├── Data/
 ├── Technical Report/
 ├── graphs/
+│   ├── Nyquist_3D_Graph.png
+│   ├── Shannon_3D_Graph.png
 │   ├── Nyquist_2D_Line_Chart.png
 │   └── Shannon_2D_Line_Chart.png
 ├── OriginPro_2024b/
