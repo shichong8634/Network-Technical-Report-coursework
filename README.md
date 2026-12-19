@@ -44,13 +44,25 @@ The results illustrate the different theoretical assumptions and transmission li
 
 ## Visualizations
 
-**Nyquist Model**
+### Nyquist Model
 
-![Nyquist Model](graphs/Nyquist_2D_Line_Chart.png)
+**3D Visualization**
 
-**Shannon Model**
+![Nyquist 3D Graph](graphs/Nyquist_3D_Graph.png)
 
-![Shannon Model](graphs/Shannon_2D_Line_Chart.png)
+**2D Line Chart**
+
+![Nyquist 2D Line Chart](graphs/figure1_Nyquist_2D_Line_Chart.png)
+
+### Shannon Model
+
+**3D Visualization**
+
+![Shannon 3D Graph](graphs/Shannon_3D_Graph.png)
+
+**2D Line Chart**
+
+![Shannon 2D Line Chart](graphs/figure2_Shannon_2D_Line_Chart.png)
 
 ## Repository Structure
 
